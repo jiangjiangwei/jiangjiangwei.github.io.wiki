@@ -1,5 +1,5 @@
 这次弄个雷达扫描效果，首先看效果图：
-![scanning](![image](file:///C:/Users/Administrator/Desktop/scanning) )
+![](https://github.com/jiangjiangwei/jiangjiangwei.github.io/raw/master/ImageLibrary/scaninng.gif)
 
 如上图：
 1. 两条横线、两个圆环  
